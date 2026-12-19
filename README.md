@@ -4,17 +4,15 @@
 
 [**기본 본문 PDF 읽기 (518쪽)**](https://github.com/KokunoYumeto/emmy-noether-ko/releases/download/noether-ko-2026-11-15-r2/01-noether-ko-base.pdf) · [교정 본문 PDF (524쪽)](https://github.com/KokunoYumeto/emmy-noether-ko/releases/download/noether-ko-2026-11-15-r2/04-noether-ko-emendations.pdf) · [2026년 11월 15일 판(r2)의 모든 파일](https://github.com/KokunoYumeto/emmy-noether-ko/releases/tag/noether-ko-2026-11-15-r2)
 
+[각 언어판의 차이](https://github.com/KokunoYumeto/emmy-noether#known-differences-between-editions)
+
+공개된 두 PDF 모두 논문 20의 수식에서 Γ가 표시되지 않는 곳이 있습니다. 해당 수식은 독일어 원문 및 LaTeX 파일과 대조해 주세요.
+
 ## How this was made: AI's failure modes, and what we do about them
 
-Everything here was produced by AI. The translation was made in a first pass mostly by GPT-5.6 Sol (OpenAI Codex,
-reasoning effort ultra) (July and August 2026). Its formulas were then brought into line with the German text, which Claude Opus 5.5 at
-effort max compared page by page with Noether's printed originals (785 page checks, 26 October 2026), in automatic and
-hand rounds by Claude Opus 5.5 at effort max (26-27 October; 2,570 lines in the last hand round), against the known
-failures of AI translation of mathematics: renamed letters, formulas changed or dropped, statements narrowed, passages
-reworked or garbled, sentences and displays dropped, broken layout. Every change passes a release filter, and every PDF
-is checked for lines running into the margin (Claude Opus 5.5 at effort high, 15 November). No person has reviewed the
-translation. What was done in each round, the measured figures and what is still open:
-[How this was made](https://github.com/KokunoYumeto/emmy-noether#how-this-was-made-ais-failure-modes-and-what-we-do-about-them).
+The original works are by Emmy Noether and the authors named in each text. Kurt Hentzelt is the author of Paper 22, edited by Noether. B. L. van der Waerden wrote up her lectures for Paper 34. Max Deuring recorded the lectures of 1929/30. Each contribution has its own rights history.
+
+The translation and typesetting are AI-produced. The German printing is the reference for notation, formulas and footnotes. The translation has no comprehensive human review. See the [editorial account](https://github.com/KokunoYumeto/emmy-noether#how-this-was-made-ais-failure-modes-and-what-we-do-about-them) and the [paper-by-paper qualifications](https://github.com/KokunoYumeto/emmy-noether#known-differences-between-editions).
 
 ## 제작 방식
 
@@ -47,4 +45,4 @@ translation. What was done in each round, the measured figures and what is still
 
 ## 권리
 
-에미 뇌터는 1935년에 사망하였으므로, 그의 저작은 유럽연합과 보호기간이 저작자 사후 70년에 끝나는 모든 곳에서 퍼블릭 도메인에 속한다. 미국에서는 1931년 이후 처음 발표된 논문이 발표 후 95년까지 보호된다(1931년의 논문은 2027년 1월 1일에 자유로워진다). 발행자가 AI가 제작한 번역·수정·조판에 대하여 권리를 가지는 범위에서, 그 권리는 [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/deed.ko)에 따라 퍼블릭 도메인에 기증된다. M. Deuring이 기록한 강의, H. Kapferer의 논문과 명시된 공동 저자의 기여는 이 표시의 대상이 아니며, 그 권리는 저작자 또는 그 상속인에게 남는다.
+에미 뇌터가 단독으로 저술하여 생전에 발표한 저작은 유럽연합의 일반적인 보호기간이 만료되었습니다. 미국에서는 1930년까지 출판된 저작이 퍼블릭 도메인에 속합니다. 이후 출판물은 보호기간이 95년일 수 있으므로 개별 확인이 필요합니다. 발행자가 AI가 제작한 번역·수정·조판에 대하여 권리를 가지는 범위에서, 그 권리는 [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/deed.ko)에 따라 퍼블릭 도메인에 기증된다. M. Deuring이 기록한 강의, H. Kapferer의 논문과 명시된 공동 저자의 기여는 이 표시의 대상이 아니며, 그 권리는 저작자 또는 그 상속인에게 남는다.
