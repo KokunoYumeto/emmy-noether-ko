@@ -2,6 +2,8 @@
 
 에미 뇌터(Emmy Noether, 1882–1935)의 수학 저작집 한국어 번역본이다. 논문 1–43, M. Deuring이 기록한 1929/30년 겨울학기 강의 「초복소량의 대수학」, H. Kapferer의 논문과 E. Noether가 공동 집필한 보충문, 그리고 참고문헌과 단신·서평·공동 편집서 목록을 수록한다. 불변식, 아이디얼, 체, 대수와 표현론을 다룬다. PDF와 편집 가능한 LaTeX로 제공한다.
 
+**논문 33편의 새 본문 (2026년 12월 22일).** 논문 1–16, 18–31, 33, 35, 36을 독일어 원문과 나란히 놓고 전부 다시 읽어 고쳤습니다 (Claude Opus 5.6, effort extra high). [한국어로 읽기](https://openmaths.org/editions/emmy-noether/2026-12-22/noether-selected-papers-1907-1930.pdf#page=2976) — [독일어 원문과 열 가지 번역을 담은 판](https://openmaths.org/editions/emmy-noether/2026-12-22/), 한국어 용어집과 기호 안내 포함 ([LaTeX 및 다른 파일](https://github.com/KokunoYumeto/emmy-noether/releases/tag/noether-selected-2026-12-22)). 나머지 논문과 강의, 참고문헌은 전체판에 있습니다.
+
 [**기본 본문 PDF 읽기 (518쪽)**](https://github.com/KokunoYumeto/emmy-noether-ko/releases/download/noether-ko-2026-11-15-r2/01-noether-ko-base.pdf) · [교정 본문 PDF (524쪽)](https://github.com/KokunoYumeto/emmy-noether-ko/releases/download/noether-ko-2026-11-15-r2/04-noether-ko-emendations.pdf) · [2026년 11월 15일 판(r2)의 모든 파일](https://github.com/KokunoYumeto/emmy-noether-ko/releases/tag/noether-ko-2026-11-15-r2)
 
 [각 언어판의 차이](https://github.com/KokunoYumeto/emmy-noether#known-differences-between-editions)
